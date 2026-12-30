@@ -40,7 +40,7 @@ function About() {
               <GraduationCap size={28} />
               <h3>Education</h3>
               <p>Master of Computer Applications
-              (MCA) </p>
+                (MCA) </p>
             </div>
 
             <div className="about-card">
@@ -58,6 +58,15 @@ function About() {
           </div>
         </div>
 
+      </div >
+      <div className="resume-button">
+      <a
+        href="/Pratik_Ollela_Resume.pdf"
+        download="Pratik_Ollela_Resume.pdf"
+        className="resume-btn"
+      >
+        Download Resume
+      </a>
       </div>
     </section>
   );
