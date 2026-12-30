@@ -23,8 +23,7 @@ function About() {
 
             <p>
               I have completed my Master of Computer Applications
-              (MCA) and Advanced Computing certification from
-              SMVITA. I enjoy learning new technologies,
+              (MCA). I enjoy learning new technologies,
               improving my programming skills and solving
               real-world problems through code.
             </p>
@@ -40,7 +39,8 @@ function About() {
             <div className="about-card">
               <GraduationCap size={28} />
               <h3>Education</h3>
-              <p>MCA & Advanced Computing</p>
+              <p>Master of Computer Applications
+              (MCA) </p>
             </div>
 
             <div className="about-card">
